@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: rgb(55 29 2);
+
+}
+
+body {
+    background: radial-gradient(circle, rgb(222 130 56) 58%, rgb(55 29 2) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+#container {
+    width: 95%;
+    height: 95%;
+
+    border-radius: 18px;
+
+    background-color: cornsilk;
+
+    display: flex;
+    flex-direction: row;
+
+    padding: 20px;
+
+    font-family: "Vend Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+
+}
+
+#left-container {
+
+    margin: 4px;
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+#right-container {
+    flex: 1;
+
+    background-image: url('./../../assets/smart-female-student-looking-book-library.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 16px;
+    display: none;
+}
+
+#subtitle-login {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+
+#header-container {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+#header-title {
+    font-size: 20px;
+    padding-right: 12px;
+    margin-left: 8px;
+    font-family: "Amarante", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#subtitle-page {
+    margin-bottom: 1.5rem;
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center
+}
+
+#welcome-text {
+    margin-bottom: 1rem;
+    font-size: 42px;
+    font-family: "Cormorant Upright", serif;
+    font-weight: 600;
+    font-style: normal;
+    text-align: center;
+
+}
+
+.input-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-text {
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+
+    height: 3rem;
+
+    border-radius: 10px;
+    border: solid 1px rgb(55 29 2);
+    padding-left: 8px;
+    background-color: #faf6e6;
+}
+
+
+main {
+    width: 100%;
+}
+
+#checkbox-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    white-space: nowrap;
+
+    gap: 8px;
+}
+
+#forgot-password {
+    color: #ea903f;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+#remember-label {
+    color: #ea903f;
+}
+
+#button-div {
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+#btn-signin {
+    margin-top: 2rem;
+    margin-bottom: 0.5rem;
+
+    height: 48px;
+    width: 96px;
+    border-radius: 10px;
+    border: solid 1px rgb(29 18 6);
+    background-color: rgb(55 29 2);
+    font-weight: 600;
+    color: #fff8dc;
+    font-family: "Vend Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 13px;
+}
+
+#create-account-link {
+    text-decoration: none;
+    color: #ea903f;
+    font-weight: 900;
+}
+
+#acount-text {
+    color: #ea903f;
+}
+
+#voltar {
+    margin-top: 2rem;
+    margin-bottom: 0.5rem;
+
+    height: 48px;
+    width: 96px;
+    border-radius: 10px;
+    border: solid 1px rgb(29 18 6);
+    background-color: rgb(55 29 2);
+    font-weight: 600;
+    color: #fff8dc;
+    font-family: "Vend Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    text-decoration: none;
+    font-size: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 50%;
+}
+
+@media (min-width: 1024px) {
+
+    #right-container {
+
+        display: block;
+        flex: 1;
+
+        background-image: url('./../../assets/smart-female-student-looking-book-library.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        border-radius: 16px;
+    }
+
+    #subtitle-page {
+        margin-bottom: 4.5rem;
+        margin-top: 3rem;
+        align-items: flex-start
+    }
+
+    #container {
+        width: 65vw;
+        height: 90vh;
+
+        main {
+            width: 80%;
+        }
+    }
+
+    #left-container {
+        align-items: flex-start;
+
+    }
+
+    #welcome-text {
+        margin-bottom: 1rem;
+        font-size: 42px;
+        font-family: "Cormorant Upright", serif;
+        font-weight: 600;
+        font-style: normal;
+        text-align: start;
+    }
+
+
+    #button-div {
+        display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    }
+
+
+    #header-container {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+    }
+
+#voltar{margin-top: 2rem;
+    margin-bottom: 0.5rem;
+
+    height: 48px;
+    width: 96px;
+    border-radius: 10px;
+    border: solid 1px rgb(29 18 6);
+    background-color: rgb(55 29 2);
+    font-weight: 600;
+    color: #fff8dc;
+    font-family: "Vend Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    text-decoration: none;
+    font-size: 13px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 50%;
+
+}
+
+}

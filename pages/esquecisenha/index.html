@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vend+Sans:ital,wght@0,300..700;1,300..700&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amarante&display=swap" rel="stylesheet">
+
+    <link rel="shortcut icon" href="./../../assets/book_9972137.png" type="image/x-icon">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Esqueci a senha</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="container">
+        <div id="left-container">
+            <header id="header-container">
+                <img src="./../../assets/book_9972137.png" alt="logo" width="25" height="25">
+                <h1 id="header-title">Livreto</h1>
+            </header>
+
+            <main>
+                <div id="subtitle-page">
+                    <h2 id="welcome-text">Ei, <br> Esqueceu sua senha?</h2>
+                    <p>Não se preocupe, tem retorno!</p>
+                </div>
+
+                <form onsubmit="alert('Cheque seu email para recuperação da senha')">
+
+                    <div class="input-container">
+                        <label>Email cadastrado:</label>
+                        <input class="input-text" type="email" placeholder="Digite seu e-mail!" required>
+                    </div>
+                    <div id="button-div">
+                        <button id="btn-signin" type="submit">Recuperar senha</button>
+                        <a id="voltar" href="./../../index.html">Voltar</a>
+                    </div>
+                </form>
+          
+            </main>
+
+            <footer>
+                <p id="acount-text">
+                    Já tem uma conta?
+                    <a id="create-account-link" href="./../login/index.html"> Login</a>
+                </p>
+            </footer>
+        </div>
+
+
+        <div id="right-container"></div>
+    </div>
+</body>
+
+</html>
